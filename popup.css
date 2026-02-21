@@ -1,0 +1,114 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: radial-gradient(circle at center, #0e4429 0%, #032312 100%);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Popup overlay now static */
+.popup-overlay {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 35% 40%, rgba(0, 255, 100, 0.2), #000 120%);
+}
+
+/* Popup box */
+.popup-box {
+  background: #f3f3f3;
+  width: 340px;
+  border-radius: 6px;
+  padding: 25px 30px;
+  position: relative;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.35);
+}
+
+/* Close button */
+.close-btn {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  font-size: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #555;
+}
+
+/* Logo */
+.popup-logo {
+  display: block;
+  margin: 0 auto 10px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Form */
+.popup-form label {
+  font-size: 14px;
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: 500;
+}
+
+.popup-form input[type="text"],
+.popup-form input[type="email"],
+.popup-form input[type="tel"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 14px;
+  outline: none;
+  background: #fff;
+}
+
+.phone-field {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.phone-field span {
+  font-size: 14px;
+  padding: 8px;
+  background: #eee;
+  border-radius: 3px;
+  color: #333333;
+}
+
+/* Radio options */
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.radio-group label {
+  font-size: 14px;
+}
+
+/* Submit button */
+.submit-btn {
+  width: 100%;
+  background-color: #0a8f55;
+  border: none;
+  color: #fff;
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 4px;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #0acd78;
+}

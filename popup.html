@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Popup Form</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <!-- Popup Overlay (Always visible now) -->
+  <div class="popup-overlay">
+    <div class="popup-box">
+      <button id="closePopupBtn" class="close-btn">&times;</button>
+      <div class="popup-header">
+        <img src="167.png" alt="Logo" class="popup-logo" />
+      </div>
+      <form class="popup-form">
+        <label>Full Name</label>
+        <input type="text" placeholder="Full Name" required />
+
+        <label>Email</label>
+        <input type="email" placeholder="Email" required />
+
+        <label>Phone (Whatsapp)</label>
+        <div class="phone-field">
+          <span>+91</span>
+          <input type="tel" placeholder="Phone Number" required />
+        </div>
+
+        <label>What do you Currently do?</label>
+        <input type="text" placeholder="Current Profession" required />
+
+        <label>How many years of experience do you have?</label>
+        <div class="radio-group">
+          <label><input type="radio" name="exp" /> No Experience</label>
+          <label><input type="radio" name="exp" /> 0–2 years</label>
+          <label><input type="radio" name="exp" /> 2–5 years</label>
+          <label><input type="radio" name="exp" /> 5–10 years</label>
+        </div>
+
+        <button type="submit" class="submit-btn">Payment</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
